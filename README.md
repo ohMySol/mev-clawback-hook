@@ -27,8 +27,10 @@ EigenAuction is a Uniswap V4 hook that gives liquidity providers back the value 
 
 ## 2 questions intro
 
-Why do LPs in an AMM lose money? Simple: arbitrageurs make money! By sniping stale prices quoted by the pool versus centralized exchange prices, the arbitrageurs make money.
-Where does this money come from? The LPs!
+- **Q:** Why do LPs in an AMM lose money? \
+Simple: arbitrageurs make money! By sniping stale prices quoted by the pool versus centralized exchange prices, the arbitrageurs make money.
+- **Q:** Where does this money come from? \
+The LPs!
 
 ---
 
